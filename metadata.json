@@ -1,0 +1,5 @@
+{
+  "name": "SorteKZ - Rodadas Rápidas",
+  "description": "A rapid-round lottery game where users select numbers from 0-99. The game features dynamic capacity rules, a 10-second round timer, and a professional draw animation with sound effects.",
+  "requestFramePermissions": []
+}
